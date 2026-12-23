@@ -1,5 +1,5 @@
 [tools]
-"dprint" = "0.60.1"
+"dprint" = "0.67.2"
 
 [tasks.format]
 alias = "fmt"
