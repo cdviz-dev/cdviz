@@ -12,7 +12,7 @@ sources:
   - https://github.com/cdviz-dev/cdviz
 dependencies:
   - name: kubewatch
-    version: 3.5.0
+    version: 4.0.0
     repository: https://robusta-charts.storage.googleapis.com
     condition: kubewatch.enabled
 appVersion: 1.2.13
